@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "kereta", "kereta\kereta.csproj", "{EBA7E41D-5079-4AD5-96F2-7F4300766EE0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EBA7E41D-5079-4AD5-96F2-7F4300766EE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBA7E41D-5079-4AD5-96F2-7F4300766EE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBA7E41D-5079-4AD5-96F2-7F4300766EE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBA7E41D-5079-4AD5-96F2-7F4300766EE0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {74F7AFF9-8E22-473D-A355-D4744CFD2750}
+	EndGlobalSection
+EndGlobal
